@@ -28,5 +28,5 @@ See the below illustrative screenshots:
 need to enable macros. When you open the workbook, the option to enable should pop up.
 
 <br>You may use this workbook however you wish. Though, I would appreciate any effort to give credit to this repo
-as it original source.
+as its original source.
 
