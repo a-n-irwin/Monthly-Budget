@@ -13,7 +13,7 @@ sections. The variances are the differences between what you budgeted and what y
 tell you whether there is a cost-saving excess (i.e. you spent less than you budgeted, or you received more income 
 than you budgeted) or a deficit (i.e. you spent more than you budgeted, or received less income than you budgeted).
 
-Illustrative screenshots:
+See the below illustrative screenshots:
 
 ### How the workbook looks with no budgeted and actual figures: ###
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/abd5c715-04af-4316-adc5-74e875c397db" />
@@ -22,7 +22,8 @@ Illustrative screenshots:
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/6426d077-70ea-4647-98c2-fe55073e8f4a" />
 
 ### How the workbook looks with both budgeted and actuals: ###
-<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/29e4a32b-315c-4359-a3d2-25f4649959f9" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/29e4a32b-315c-4359-a3d2-25f4649959f9" />\
+
 
 You may use this workbook however you wish. Though, I would appreciate any effort to give credit to this repo
 as it original source.
