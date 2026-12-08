@@ -24,6 +24,8 @@ See the below illustrative screenshots:
 ### How the workbook looks with both budgeted and actuals: ###
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/29e4a32b-315c-4359-a3d2-25f4649959f9" />
 
+<br>The workbook uses Excel Macros. Without it, the code for adding and removing items to section won't work. So, you'll
+need to enable macros. When you open the workbook, the option to enable should pop up.
 
 <br>You may use this workbook however you wish. Though, I would appreciate any effort to give credit to this repo
 as it original source.
