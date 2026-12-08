@@ -22,11 +22,10 @@ See the below illustrative screenshots:
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/6426d077-70ea-4647-98c2-fe55073e8f4a" />
 
 ### How the workbook looks with both budgeted and actuals: ###
-<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/29e4a32b-315c-4359-a3d2-25f4649959f9" />\
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/29e4a32b-315c-4359-a3d2-25f4649959f9" />
 
 
 You may use this workbook however you wish. Though, I would appreciate any effort to give credit to this repo
-as it original source.
-
-
+as it original source. You can also reach out to me by the mail on my profile if you want more information about
+the how the workbook was made.
 
