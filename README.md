@@ -1,2 +1,2 @@
 # Monthly-Budget
-A simple Excel workbook to help with planning and tracking your budgets
+I made a simple Excel workbook to help me with planning and budgeting. 
