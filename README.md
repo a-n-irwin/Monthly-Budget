@@ -16,7 +16,7 @@ than you budgeted) or a deficit (i.e. you spent more than you budgeted, or recei
 See the below illustrative screenshots:
 
 ### How the workbook looks with no budgeted and actual figures: ###
-<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/abd5c715-04af-4316-adc5-74e875c397db" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/5dc6201f-0d22-47ff-b789-c6f5d3762fda" />
 
 ### How the workbook looks with budgeted figures: ###
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/6426d077-70ea-4647-98c2-fe55073e8f4a" />
